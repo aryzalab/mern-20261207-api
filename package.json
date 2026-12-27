@@ -1,0 +1,28 @@
+{
+  "name": "mern-261207-api",
+  "version": "1.0.0",
+  "description": "E-commerce API built on Node.js and Express",
+  "homepage": "https://github.com/aryzalab/mern-20261207-api#readme",
+  "bugs": {
+    "url": "https://github.com/aryzalab/mern-20261207-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aryzalab/mern-20261207-api.git"
+  },
+  "license": "MIT",
+  "author": "Sam",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
