@@ -18,9 +18,4 @@
 
 ===============================
 
-- FileSystem
-- HTTP
-- URL
-- Path
-- Event
-- OS
+- Async programming: Callback, promises, async-await (JS)
