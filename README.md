@@ -16,6 +16,15 @@
 - Event loop
 - Non-blocking I/O operation
 
-===============================
+## Asynchronous Programming
 
-- Async programming: Callback, promises, async-await (JS)
+- Non-blocking operation
+- Callback
+- Promise
+  - Async-await
+- Callback -> Promise
+
+==================================
+
+Express.js
+Layered Architecture
