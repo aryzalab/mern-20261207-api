@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Iphone 18",
+    "price": 180000
+  },
+  {
+    "id": 2,
+    "name": "MacBook Air",
+    "price": 240000
+  },
+  {
+    "id": 3,
+    "name": "Samsung S26 Ultra",
+    "price": 180000
+  },
+  {
+    "id": 4,
+    "name": "Pixel 11",
+    "price": 200000
+  }
+]

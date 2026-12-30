@@ -24,7 +24,32 @@
   - Async-await
 - Callback -> Promise
 
+# Express.js
+
+- It is a Node.js API/Backend framework
+- It simplifies the HTTP module of Node.js
+- Used to build API (Application program interface)
+- Fast, unopinionated, minimalist
+
+## API
+
+- REST API (Representational State Transfer)
+- Format: JSON
+
+## JSON
+
+- JSON.parse(): JSON -> Object
+- JSON.stringfy(): Object -> JSON
+
+## HTTP Methods
+
+- GET: Read
+- POST: Create
+- PUT: Update
+- DELETE: Delete
+- PATCH: Partial update
+
 ==================================
 
-Express.js
-Layered Architecture
+- Layered Architecture
+- Postman
