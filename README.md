@@ -49,7 +49,23 @@
 - DELETE: Delete
 - PATCH: Partial update
 
+## Layered Architecture
+
+1. API Layer (Presentation layer)
+  - Routes
+  - Controllers
+  - Middlewares
+
+2. Business logic layer
+  - Services
+
+3. Persistance layer
+  - Repositories
+  - Models
+
+4. Database layer
+
 ==================================
 
-- Layered Architecture
+- MongoDB, mongoose
 - Postman
